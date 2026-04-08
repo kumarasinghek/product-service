@@ -17,7 +17,7 @@ import com.ecommerce.productservice.domain.Product;
 import com.ecommerce.productservice.service.ProductService;
 
 @RestController
-@RequestMapping("/products")
+@RequestMapping("/api/products")
 public class ProductController {
 
 	@Autowired
